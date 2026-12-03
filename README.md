@@ -2,7 +2,7 @@
 
 [![verifiable receipts](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fzambo.dev%2Fapi%2Fstats&query=%24.public_receipts&label=verifiable%20receipts&color=c6ff3d&cacheSeconds=300)](https://zambo.dev/numbers/)
 
-Zambo, the verifiable work layer for AI, as a Gemini CLI extension. Installing it wires Gemini CLI to one keyless remote MCP endpoint, https://zambo.dev/mcp, serving 153 tools (37 on the default surface), so work you start in Gemini can be checked by anyone and picked up in another AI instead of dying inside one session.
+Zambo, the verifiable work layer for AI, as a Gemini CLI extension. Installing it wires Gemini CLI to one keyless remote MCP endpoint, https://zambo.dev/mcp, serving 153 tools, so work you start in Gemini can be checked by anyone and picked up in another AI instead of dying inside one session.
 
 Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard. Every call returns a verifiable AER-1 receipt (IETF Internet-Draft draft-zambo-aer1-26), checkable at https://zambo.dev/verify/ with no account.
 
