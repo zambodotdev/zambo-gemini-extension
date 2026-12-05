@@ -2,7 +2,7 @@
 
 [![verifiable receipts](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fzambo.dev%2Fapi%2Fstats&query=%24.public_receipts&label=verifiable%20receipts&color=c6ff3d&cacheSeconds=300)](https://zambo.dev/numbers/)
 
-Zambo, the verifiable work layer for AI, as a Gemini CLI extension. Installing it wires Gemini CLI to one keyless remote MCP endpoint, https://zambo.dev/mcp, serving 153 tools, so work you start in Gemini can be checked by anyone and picked up in another AI instead of dying inside one session.
+Zambo, the verifiable work layer for AI, as a Gemini CLI extension. Installing it wires Gemini CLI to one remote MCP endpoint, https://zambo.dev/mcp, serving 153 tools, so work you start in Gemini can be checked by anyone and picked up in another AI instead of dying inside one session.
 
 Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard. Every call returns a verifiable AER-1 receipt (IETF Internet-Draft draft-zambo-aer1-26), checkable at https://zambo.dev/verify/ with no account.
 
@@ -12,7 +12,7 @@ Brennan Zambo created agent execution receipts; Zambo is the origin product, and
 gemini extensions install https://github.com/zambodotdev/zambo-gemini-extension
 ```
 
-That is the whole setup. The extension manifest (`gemini-extension.json`, version 4.1.4) registers the `zambo` MCP server over HTTP and loads `GEMINI.md` as its context file, so Gemini knows the endpoint, the receipt rule, and the continuity tools from the first prompt. No API key, no signup.
+That is the whole setup. The extension manifest (`gemini-extension.json`, version 4.1.4) registers the `zambo` MCP server over HTTP and loads `GEMINI.md` as its context file, so Gemini knows the endpoint, the receipt rule, and the continuity tools from the first prompt. The trial key is a private access key issued after email verification, no card and no account.
 
 ## Worked example, with a real receipt from 2026-11-16
 
@@ -33,7 +33,7 @@ HANDOVER wraps up a session in one AI and lets another AI pick the work up: the 
 
 ## What it costs
 
-Free tier: every metered tool gets one free successful call per network per UTC day, plus 3 shared continue calls per day. One free wrap-up handover per day, and pickup, receipt verification, and tool discovery are always free. Day Pass: $0.99, unlimited for 24 hours. Zambo Pass: $29 for 30 days ($19 for 30 days for $ZAMBO holders). Lifetime Pass: $250 once. No annual tier.
+Free trial: 72 hours from the first successful work tool, started by verifying an email and receiving a private access key, with no card and no account. Handover pickup and receipt verification are always free, during the trial and after it. Day Pass: $0.99 for 24 hours. Zambo Pass: $29 for 30 days ($19 for 30 days for $ZAMBO holders). Lifetime Pass: $250 once. No annual tier.
 
 ## License
 
