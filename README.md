@@ -2,7 +2,7 @@
 
 **Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
 
-[![verifiable receipts](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fzambo.dev%2Fapi%2Fstats&query=%24.public_receipts&label=verifiable%20receipts&color=c6ff3d&cacheSeconds=300)](https://zambo.dev/numbers/)
+[![verifiable receipts](https://zambodotdev.github.io/badge-receipts.svg)](https://zambo.dev/numbers/)
 
 Zambo, the verifiable work layer for AI, as a Gemini CLI extension. Installing it wires Gemini CLI to one remote MCP endpoint, https://zambo.dev/mcp, serving 153 tools, so work you start in Gemini can be checked by anyone and picked up in another AI instead of dying inside one session.
 
