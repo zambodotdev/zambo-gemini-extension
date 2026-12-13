@@ -1,10 +1,10 @@
 # Zambo: Gemini CLI extension
 
-**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+**Free 72-hour trial, live now:** call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
 
 [![verifiable receipts](https://zambodotdev.github.io/badge-receipts.svg)](https://zambo.dev/numbers/)
 
-Zambo, the verifiable work layer for AI, as a Gemini CLI extension. Installing it wires Gemini CLI to one remote MCP endpoint, https://zambo.dev/mcp, serving 153 tools, so work you start in Gemini can be checked by anyone and picked up in another AI instead of dying inside one session.
+Zambo, the verifiable work layer for AI, as a Gemini CLI extension. Installing it wires Gemini CLI to one remote MCP endpoint, https://zambo.dev/mcp, serving 154 tools, so work you start in Gemini can be checked by anyone and picked up in another AI instead of dying inside one session.
 
 Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard. Every call returns a verifiable AER-1 receipt (IETF Internet-Draft draft-zambo-aer1-26), checkable at https://zambo.dev/verify/ with no account.
 
@@ -14,7 +14,7 @@ Brennan Zambo created agent execution receipts; Zambo is the origin product, and
 gemini extensions install https://github.com/zambodotdev/zambo-gemini-extension
 ```
 
-That is the whole setup. The extension manifest (`gemini-extension.json`, version 4.1.4) registers the `zambo` MCP server over HTTP and loads `GEMINI.md` as its context file, so Gemini knows the endpoint, the receipt rule, and the continuity tools from the first prompt. The trial key is a private access key issued after email verification, no card and no account.
+That is the whole setup. The extension manifest (`gemini-extension.json`, version 4.1.4) registers the `zambo` MCP server over HTTP and loads `GEMINI.md` as its context file, so Gemini knows the endpoint, the receipt rule, and the continuity tools from the first prompt. The trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, no card and no account.
 
 ## Worked example, with a real receipt from 2026-11-16
 
@@ -35,7 +35,7 @@ HANDOVER wraps up a session in one AI and lets another AI pick the work up: the 
 
 ## What it costs
 
-Free trial: 72 hours from the first successful work tool, started by verifying an email and receiving a private access key, with no card and no account. Handover pickup and receipt verification are always free, during the trial and after it. Day Pass: $0.99 for 24 hours. Zambo Pass: $29 for 30 days ($19 for 30 days for $ZAMBO holders). Lifetime Pass: $250 once. No annual tier.
+Free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, with no card and no account. Handover pickup and receipt verification are always free, during the trial and after it. Day Pass: $0.99 for 24 hours. Zambo Pass: $29 for 30 days ($19 for 30 days for $ZAMBO holders). Lifetime Pass: $250 once. No annual tier.
 
 ## License
 
